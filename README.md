@@ -145,8 +145,8 @@ const faraz = {
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=FarazAhmad-117&show_icons=true&theme=tokyonight&hide_border=true" alt="farazahmad-117 stats" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=FarazAhmad-117&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="farazahmad-117 top langs" height="180"/>
+<img src="./profile/stats.svg" alt="farazahmad-117 stats" height="180"/>
+<img src="./profile/top-langs.svg" alt="farazahmad-117 top langs" height="180"/>
 
 <br/>
 
@@ -163,14 +163,6 @@ const faraz = {
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=FarazAhmad-117&theme=tokyonight&hide_border=true" alt="Faraz's Streak" />
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FarazAhmad-117&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="100%" />
 </div>
 
 ---
