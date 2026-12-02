@@ -2,16 +2,18 @@
 
 <div align="center">
 
+<!-- animated terminal hero (banner.svg lives in this repo) -->
+<img src="./banner.svg" alt="faraz@indepth: ~/automation" width="100%" />
 
 # Hi 👋, I'm Faraz Ahmad
-### 🚀 Full Stack Engineer · Web3 Explorer · Open Source Enthusiast
+### 🚀 AI Automation Engineer · Full Stack Dev · Open Source Enthusiast
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer+from+Pakistan+🇵🇰;MERN+%7C+Next.js+%7C+Django+%7C+ASP.NET;Building+cool+things+on+the+web+%F0%9F%9B%B8;Venturing+into+Web3+%E2%9C%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=AI+Automation+Engineer+from+Pakistan+%F0%9F%87%B5%F0%9F%87%B0;Ctrl%2BC%2C+Ctrl%2BV%2C+pray.+Somehow+I'm+still+employed.;n8n+%7C+GoHighLevel+%7C+Next.js+%7C+Supabase;MERN+%7C+Next.js+%7C+Django+%7C+ASP.NET;Teaching+computers+to+do+my+chores+%E2%9A%A1;Venturing+into+Web3+%E2%9C%A8)](https://git.io/typing-svg)
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=farazahmad-117&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/farazahmad-117)
-[![Portfolio](https://img.shields.io/badge/Portfolio-farazahmad.dev-0e75b6?style=for-the-badge&logo=vercel&logoColor=white)](https://farazahmad.dev/)
+[![Profile Views](https://komarev.com/ghpvc/?username=farazahmad-117&label=Profile%20views&color=7aa2f7&style=for-the-badge)](https://github.com/farazahmad-117)
+[![Portfolio](https://img.shields.io/badge/Portfolio-farazahmad.dev-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white)](https://farazahmad.dev/)
 [![Email](https://img.shields.io/badge/Email-farazahmad31048@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farazahmad31048@gmail.com)
 
 </div>
@@ -32,12 +34,14 @@
 
 ```ts
 const faraz = {
-  location: "Pakistan 🇵🇰",
-  role: "Full Stack Engineer",
-  stack: ["MERN", "Next.js", "Django", "ASP.NET"],
-  exploring: ["Web3", "Blockchain", "AI Integration"],
+  location: "Lahore, Pakistan 🇵🇰",
+  role: "AI Automation Engineer · Full Stack Dev",
+  currently: "Founder @ Indepth Solution",
+  stack: ["n8n", "GoHighLevel", "Retell AI", "MERN", "Next.js", "Django", "Supabase"],
+  exploring: ["AI Agents", "Voice AI", "Web3"],
+  motto: "Mess around. Find out. Ship it.",
   funFact: "I find life harder than coding 😄",
-  portfolio: "https://farazahmad.vercel.app/",
+  portfolio: "https://farazahmad.dev",
   contact: "farazahmad31048@gmail.com",
 };
 ```
@@ -46,11 +50,13 @@ const faraz = {
 
 ## 🔥 What I'm Up To
 
-- 🔭 Currently working on **[DEN](https://digitalempowermentnetwork.org/)** — Digital Empowerment Network
-- 🌱 Building major projects in **Next.js** — check out **[Gidora](https://gidora-alpha.vercel.app)**
-- 🛸 Venturing into **Web3** — explore **[Kryptocean](https://kryptocean.vercel.app/)**
-- 📱 Recently shipped **Aora** mobile app → [Download APK](https://expo.dev/artifacts/eas/kc5dnok7oumPKjMzuAg8fD.apk)
-- 😎 Just finished **[Eduela](https://eduela.vercel.app)** and **[Zetto](https://zetto.vercel.app/)**
+- 🏢 Running **Indepth Solution**: AI automation, GoHighLevel, n8n and custom software for US businesses
+- 🚛 Building **[Yard Terminal](https://yardterminal.com)**: inventory and listing platform for salvage yards
+- 🔭 Previously worked on **[DEN](https://digitalempowermentnetwork.org/)**: Digital Empowerment Network
+- 🌱 Building major projects in **Next.js**: check out **[Gidora](https://gidora-alpha.vercel.app)**
+- 🛸 Venturing into **Web3**: explore **[Kryptocean](https://kryptocean.vercel.app/)**
+- 📱 Shipped the **Aora** mobile app → [Download APK](https://expo.dev/artifacts/eas/kc5dnok7oumPKjMzuAg8fD.apk)
+- 😎 Finished **[Eduela](https://eduela.vercel.app)** and **[Zetto](https://zetto.vercel.app/)**
 - 🤝 Looking for help with **[Break Time](https://github.com/FarazAhmad-117/break_time)**
 - ⚡ Fun fact: **I find life harder than coding**
 
@@ -62,6 +68,8 @@ const faraz = {
 
 | Project | Description | Tech Stack | Links |
 |---------|-------------|------------|-------|
+| 🏢 **Indepth Solution** | AI automation + GoHighLevel agency | n8n, GoHighLevel, Retell AI | [Site](https://indepthsolution.net) |
+| 🚛 **Yard Terminal** | Inventory + listing platform for salvage yards | Next.js, Supabase | [Live](https://yardterminal.com) |
 | 🤖 **Geniusko** | Full-fledged AI Content Generation Platform | Next.js, Clerk, OpenAI, Supabase, Zustand | [Live](https://geniusko.com/) |
 | 💬 **ChitCat** | Real-time messaging app | Next.js, NextAuth, Pusher, Prisma, MongoDB | [Live](https://chitchatpro.vercel.app/) · [Repo](https://github.com/FarazAhmad-117/chitchat) |
 | 🌊 **Kryptocean** | Web3 crypto explorer | Web3, Blockchain | [Live](https://kryptocean.vercel.app/) |
@@ -76,6 +84,14 @@ const faraz = {
 ## 🛠️ Languages & Tools
 
 <div align="center">
+
+### Automation & AI
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1E90FF?style=for-the-badge)
+![Retell AI](https://img.shields.io/badge/Retell_AI-000000?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -100,6 +116,7 @@ const faraz = {
 
 ### Database & Cloud
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
 ![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
@@ -124,19 +141,19 @@ const faraz = {
 
 <div align="center">
 
-![github stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FarazAhmad-117&theme=nord_dark)
+![github stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FarazAhmad-117&theme=tokyonight)
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=FarazAhmad-117&show_icons=true&theme=nord&locale=en&hide_border=true" alt="farazahmad-117 stats" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=FarazAhmad-117&show_icons=true&locale=en&layout=compact&theme=nord&hide_border=true" alt="farazahmad-117 top langs" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=FarazAhmad-117&show_icons=true&theme=tokyonight&hide_border=true" alt="farazahmad-117 stats" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=FarazAhmad-117&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="farazahmad-117 top langs" height="180"/>
 
 <br/>
 
-![github stats](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FarazAhmad-117&theme=nord_dark)
-![github stats](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FarazAhmad-117&theme=nord_dark)
-![github stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FarazAhmad-117&theme=nord_dark)
-![github stats](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FarazAhmad-117&theme=nord_dark)
+![github stats](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FarazAhmad-117&theme=tokyonight)
+![github stats](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FarazAhmad-117&theme=tokyonight)
+![github stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FarazAhmad-117&theme=tokyonight)
+![github stats](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FarazAhmad-117&theme=tokyonight)
 
 </div>
 
@@ -145,17 +162,35 @@ const faraz = {
 ## 🔥 Streak Stats
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FarazAhmad-117&theme=nord&hide_border=true" alt="Faraz's Streak" />
+  <img src="https://streak-stats.demolab.com/?user=FarazAhmad-117&theme=tokyonight&hide_border=true" alt="Faraz's Streak" />
 </div>
 
 ---
 
-## 🐍 Contribution Graph
+## 📈 Activity Graph
 
 <div align="center">
-  <a href="https://github.com/FarazAhmad-117/">
-    <img alt="Snake animation" src="https://github.com/mikyll/mikyll/blob/output/github-contribution-grid-snake.svg"/>
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FarazAhmad-117&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="100%" />
+</div>
+
+---
+
+## 🧊 3D Contribution Graph
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-snake/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-snake/github-snake.svg" />
+    <img alt="Snake animation" src="./profile-snake/github-snake-dark.svg" />
+  </picture>
 </div>
 
 ---
@@ -166,7 +201,7 @@ const faraz = {
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faraz-ahmad-dev)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/farazahmad)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white)](https://farazahmad.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white)](https://farazahmad.dev/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farazahmad31048@gmail.com)
 
 </div>
@@ -190,4 +225,5 @@ const faraz = {
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
   <i>⚡ "I find life harder than coding" — Faraz Ahmad</i>
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=140&color=gradient&section=footer&reversal=true&stroke=7aa2f7&strokeWidth=2&textBg=false" width="100%" alt="footer" />
 </div>
